@@ -24,11 +24,8 @@
     --border-soft:rgba(240,237,228,0.13);
     --radius:2px;
   }
-
   *{box-sizing:border-box; margin:0; padding:0;}
-
   html{scroll-behavior:smooth;}
-
   body{
     background:var(--bg-deep);
     color:var(--text-light);
@@ -36,32 +33,26 @@
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
-
   h1,h2,h3, .display{
     font-family:'Oswald', sans-serif;
     text-transform:uppercase;
     letter-spacing:0.03em;
     font-weight:600;
   }
-
   .mono{
     font-family:'IBM Plex Mono', monospace;
     letter-spacing:0.04em;
   }
-
   a{color:var(--accent-blue);}
-
   :focus-visible{
     outline:2px solid var(--accent-blue);
     outline-offset:3px;
   }
-
   .wrap{
     max-width:1080px;
     margin:0 auto;
     padding:0 24px;
   }
-
   /* ---------- NAV ---------- */
   nav{
     position:sticky; top:0; z-index:50;
@@ -95,7 +86,6 @@
     transition:color .2s ease;
   }
   .navlinks a:hover{color:var(--text-light);}
-
   /* ---------- HERO ---------- */
   .hero{
     position:relative;
@@ -164,7 +154,6 @@
   }
   .btn.primary:hover{background:#5a89a8;}
   .btn:not(.primary):hover{border-color:var(--text-light);}
-
   /* ---------- SECTION HEADERS ---------- */
   section{padding:96px 0;}
   .section-head{
@@ -188,7 +177,6 @@
     font-size:28px;
     color:var(--text-light);
   }
-
   /* ---------- ABOUT ---------- */
   .about-grid{
     display:grid;
@@ -222,7 +210,6 @@
     color:var(--text-muted);
     margin-top:4px;
   }
-
   /* ---------- EXPERIENCE ---------- */
   .log-list{
     display:flex;
@@ -254,7 +241,6 @@
     color:var(--text-muted);
     max-width:680px;
   }
-
   /* ---------- DOSSIERS ---------- */
   .dossier-grid{
     display:grid;
@@ -267,10 +253,8 @@
     color:var(--ink);
     border-radius:var(--radius);
     overflow:visible;
-    opacity:0; transform:translateY(16px);
-    transition:opacity .6s ease, transform .6s ease;
+    opacity:1; transform:none; /* Correction : forcer l'affichage immédiat sans JS */
   }
-  .dossier.in{opacity:1; transform:translateY(0);}
   .dossier::before{
     content:"";
     position:absolute;
@@ -340,7 +324,6 @@
   }
   .dossier .meta a{color:var(--accent-blue); text-decoration:none;}
   .dossier .meta a:hover{text-decoration:underline;}
-
   /* ---------- COMPETENCES ---------- */
   .skills-grid{
     display:grid;
@@ -377,7 +360,6 @@
     font-size:14px;
     color:var(--text-muted);
   }
-
   /* ---------- CHAINE ---------- */
   .channel-card{
     background:var(--bg-panel);
@@ -419,7 +401,6 @@
     background:var(--accent-blue-soft);
     border-color:rgba(79,142,240,0.35);
   }
-
   /* ---------- CONTACT ---------- */
   footer{
     border-top:1px solid var(--border-soft);
@@ -451,13 +432,11 @@
     text-transform:uppercase;
     letter-spacing:0.06em;
   }
-
   @media (max-width:760px){
     .about-grid{grid-template-columns:1fr;}
     .channel-card{grid-template-columns:1fr;}
     .navlinks{display:none;}
   }
-
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
     .dossier{transition:none; opacity:1; transform:none;}
@@ -465,7 +444,6 @@
 </style>
 </head>
 <body>
-
 <nav>
   <div class="wrap">
     <a href="#top" class="brand">Arthur<span>.</span></a>
@@ -479,7 +457,6 @@
     </ul>
   </div>
 </nav>
-
 <header class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow">Portfolio — Community Management</div>
@@ -491,7 +468,6 @@
     </div>
   </div>
 </header>
-
 <section id="about">
   <div class="wrap">
     <div class="section-head">
@@ -511,7 +487,6 @@
     </div>
   </div>
 </section>
-
 <section id="experience" style="background:var(--bg-panel); border-top:1px solid var(--border-soft); border-bottom:1px solid var(--border-soft);">
   <div class="wrap">
     <div class="section-head">
@@ -519,7 +494,6 @@
       <h2>Expérience communautaire</h2>
     </div>
     <div class="log-list">
-
       <article class="log-entry">
         <div class="log-meta">
           <span class="tag">En cours</span>
@@ -528,7 +502,6 @@
         <h3>Club YouTube — communauté Skool</h3>
         <p>Anime au quotidien une communauté Skool dédiée au business et à l'entrepreneuriat (50 à 200 membres) : modération des échanges, relance des discussions, mise en place de rituels d'engagement réguliers. Le taux d'engagement de la communauté a progressé sur la période.</p>
       </article>
-
       <article class="log-entry">
         <div class="log-meta">
           <span class="tag done">Terminé</span>
@@ -537,11 +510,9 @@
         <h3>Groupes WhatsApp & Telegram</h3>
         <p>A organisé et modéré plusieurs groupes WhatsApp et Telegram (groupe de classe, groupe d'entraide entre amis) pendant une année scolaire : partage de ressources utiles, coordination logistique, régulation des échanges pour garder des groupes actifs et sains.</p>
       </article>
-
     </div>
   </div>
 </section>
-
 <section id="dossiers" style="background:var(--bg-panel); border-top:1px solid var(--border-soft); border-bottom:1px solid var(--border-soft);">
   <div class="wrap">
     <div class="section-head">
@@ -549,7 +520,6 @@
       <h2>Dossiers publiés</h2>
     </div>
     <div class="dossier-grid">
-
       <article class="dossier">
         <div class="dossier-head"><span>Dossier N°01</span><span>Industrie auto</span></div>
         <div class="dossier-body">
@@ -562,7 +532,6 @@
           <div class="meta"><span>11:48</span><a href="https://youtu.be/j9lNAXUkZEo" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
         </div>
       </article>
-
       <article class="dossier">
         <div class="dossier-head"><span>Dossier N°02</span><span>Industrie auto</span></div>
         <div class="dossier-body">
@@ -575,9 +544,8 @@
           <div class="meta"><span>12:05</span><a href="https://youtu.be/vKRmfrW49_k" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
         </div>
       </article>
-
       <article class="dossier">
-        <div class="dossier-head"><span>Dossier N°03</span><span>Industrie auto</span></div>
+    <div class="dossier-head"><span>Dossier N°03</span><span>Industrie auto</span></div>
         <div class="dossier-body">
           <div class="video-frame">
             <span class="stamp">Publié</span>
@@ -585,14 +553,12 @@
           </div>
           <h3>TVR : la voiture de sport qui tuait ses conducteurs (et personne n'a rien fait)</h3>
           <p class="synopsis">Plongée dans l'histoire de TVR, ses sportives sans assistance électronique ni airbags, et les choix industriels qui ont mené la marque à sa perte.</p>
-          <div class="meta"><span>10:50</span><a href="https://youtu.be/QKypLUw6rbY" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
+          <div class="meta"><span>10:50</span><a href="https://QKypLUw6rbY" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
         </div>
       </article>
-
     </div>
   </div>
 </section>
-
 <section id="competences">
   <div class="wrap">
     <div class="section-head">
@@ -618,4 +584,5 @@
       <div class="skill">
         <div class="icon-badge"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
         <h3>Gestion multi-plateformes</h3>
-        <p>Adapter un 
+        <p>Adapter un même sujet aux codes de YouTube, LinkedIn, Instagram et X sans perdre la coherence de marque.</p>
+    
